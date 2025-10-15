@@ -1,0 +1,5 @@
+{
+  "name": "SatsPerp – Native Bitcoin Collateral Perpetuals",
+  "description": "A hackathon-ready MVP for native Bitcoin perpetuals trading that connects to Xverse Wallet, integrates with a mock Extended protocol, and simulates gasless transactions via AVNU paymaster, featuring an AI Trading Assistant.",
+  "requestFramePermissions": []
+}
